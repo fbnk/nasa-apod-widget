@@ -11,7 +11,8 @@ NASA Astronomy Picture of the Day on your iOS Home Screen, powered by [Scriptabl
 - Small, medium and large widgets
 - Automatic refresh, subject to iOS scheduling
 - Persistent local storage and offline fallback
-- High-resolution image rendering and gradient overlay (HD release candidate)
+- High-resolution image rendering (up to 1,200 pixels) with Retina scaling and gradient overlay
+- Lossless PNG cache in an isolated local storage directory
 - English interface and date labels
 - Video previews when available
 - Links to NASA articles
@@ -46,6 +47,6 @@ Astronomy content is provided by [NASA APOD](https://science.nasa.gov/apod/). In
 
 ## Release status
 
-The HD release candidate has been visually tested on iOS in small, medium and large Home Screen sizes. Automatic daily rollover and offline recovery of the HD version remain pending validation. The HD release candidate is available in this repository.
+Version 1.0.0 has been visually tested on iOS in small, medium and large Home Screen sizes. Automatic daily rollover and offline recovery of the HD version remain pending validation. See [releases](https://github.com/fbnk/nasa-apod-widget/releases).
 
 The preview photograph remains the property of its copyright holder. Attribution does not imply a license to reuse it.

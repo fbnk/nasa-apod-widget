@@ -3,7 +3,7 @@
 // icon-color: deep-blue; icon-glyph: star;
 
 // NASA APOD Widget
-// Version: 1.0.0-rc.1
+// Version: 1.0.0
 // https://github.com/fbnk/nasa-apod-widget
 
 const NASA_PAGE = "https://science.nasa.gov/apod/";
