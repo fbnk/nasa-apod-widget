@@ -7,7 +7,8 @@ NASA Astronomy Picture of the Day on your iOS Home Screen, powered by [Scriptabl
 - Small, medium and large widgets
 - Automatic refresh, subject to iOS scheduling
 - Persistent local storage and offline fallback
-- Adaptive image scaling and gradient overlay
+- High-resolution image rendering and gradient overlay (HD release candidate)
+- English interface and date labels
 - Video previews when available
 - Links to NASA articles
 
@@ -39,4 +40,8 @@ The widget requests refreshes every 30–60 minutes; iOS determines actual execu
 
 Astronomy content is provided by [NASA APOD](https://science.nasa.gov/apod/). Individual images may belong to third-party copyright holders. No rights to NASA content or third-party photographs are granted by this project. This is an independent, unofficial project, not affiliated with NASA.
 
-Project setup is in progress.
+## Release status
+
+The HD release candidate has been visually tested on iOS in small, medium and large Home Screen sizes. Automatic daily rollover and offline recovery of the HD version remain pending validation. The repository script will be updated once the exact tested candidate is available.
+
+Example APOD: [Geminid Meteors over the Mangyu Waterfall](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/), photograph © Luo Hongyang. Screenshots containing third-party photography are not redistributed without confirmed permission.
