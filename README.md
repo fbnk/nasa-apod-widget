@@ -2,6 +2,10 @@
 
 NASA Astronomy Picture of the Day on your iOS Home Screen, powered by [Scriptable](https://scriptable.app/). No API key or additional backend required.
 
+![Small, medium and large NASA APOD widgets](assets/widget-preview.webp)
+
+*Image credit: © Luo Hongyang. Source: [NASA APOD, December 27, 2026](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/). Preview assembled from Home Screen screenshots and AI-assisted edge cleanup; not a pixel-exact screenshot.*
+
 ## Features
 
 - Small, medium and large widgets
@@ -42,6 +46,6 @@ Astronomy content is provided by [NASA APOD](https://science.nasa.gov/apod/). In
 
 ## Release status
 
-The HD release candidate has been visually tested on iOS in small, medium and large Home Screen sizes. Automatic daily rollover and offline recovery of the HD version remain pending validation. The repository script will be updated once the exact tested candidate is available.
+The HD release candidate has been visually tested on iOS in small, medium and large Home Screen sizes. Automatic daily rollover and offline recovery of the HD version remain pending validation. The HD release candidate is available in this repository.
 
-Example APOD: [Geminid Meteors over the Mangyu Waterfall](https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/), photograph © Luo Hongyang. Screenshots containing third-party photography are not redistributed without confirmed permission.
+The preview photograph remains the property of its copyright holder. Attribution does not imply a license to reuse it.
